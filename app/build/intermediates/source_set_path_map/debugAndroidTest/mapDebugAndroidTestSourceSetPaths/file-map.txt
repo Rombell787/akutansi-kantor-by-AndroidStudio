@@ -1,0 +1,6 @@
+com.akutansikantor.test.app-core-1.6.1-0 C:\Users\user\.gradle\caches\8.11.1\transforms\5ed0f797cbccc6183b215dba24ed1c6b\transformed\core-1.6.1\res
+com.akutansikantor.test.app-tracing-1.2.0-1 C:\Users\user\.gradle\caches\8.11.1\transforms\8eb5c97bed765e7eb618bd1499e7a5ff\transformed\tracing-1.2.0\res
+com.akutansikantor.test.app-androidTest-2 C:\Users\user\AndroidStudioProjects\akutansikantor\app\build\generated\res\resValues\androidTest\debug
+com.akutansikantor.test.app-mergeDebugAndroidTestResources-3 C:\Users\user\AndroidStudioProjects\akutansikantor\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.akutansikantor.test.app-mergeDebugAndroidTestResources-4 C:\Users\user\AndroidStudioProjects\akutansikantor\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.akutansikantor.test.app-debugAndroidTest-5 C:\Users\user\AndroidStudioProjects\akutansikantor\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
